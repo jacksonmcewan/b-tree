@@ -1,9 +1,3 @@
-//
-//  main.h
-//  P3 CODE
-//
-//  Created by Jackson McEwan on 10/6/21.
-//
 
 #ifndef main_h
 #define main_h

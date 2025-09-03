@@ -1,9 +1,3 @@
-//
-//  position.h
-//  P3 CODE
-//
-//  Created by Jackson McEwan on 10/6/21.
-//
 
 #ifndef position_h
 #define position_h

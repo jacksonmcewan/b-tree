@@ -1,9 +1,3 @@
-//
-//  errors.h
-//  P3 CODE
-//
-//  Created by Jackson McEwan on 10/6/21.
-//
 
 #ifndef errors_h
 #define errors_h

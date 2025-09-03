@@ -1,9 +1,3 @@
-//
-//  main.cpp
-//  P3 CODE
-//
-//  Created by Jackson McEwan on 10/6/21.
-//
 
 #include "main.h"
 #include <stdlib.h>

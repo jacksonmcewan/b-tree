@@ -1,17 +1,6 @@
-//
-//  btnode.h
-//  P3 CODE
-//
-//  Created by Jackson McEwan on 10/6/21.
-//
 
 #ifndef btnode_h
 #define btnode_h
-
-/*
- * btnode.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
 
 template <typename K>
 class BTNode {

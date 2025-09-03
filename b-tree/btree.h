@@ -1,9 +1,3 @@
-//
-//  btree.h
-//  P3 CODE
-//
-//  Created by Jackson McEwan on 10/6/21.
-//
 
 #ifndef btree_h
 #define btree_h
@@ -11,12 +5,6 @@
 #include "errors.h"
 #include "position.h"
 #include "btnode.h"
-
-/*
- * btree.txt
- * Copyright (c) 2020 Mark Maloof.  All Rights Reserved.  See LICENSE.
- */
-
 
 template <typename K> class Position;
 
